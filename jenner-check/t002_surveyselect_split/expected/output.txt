@@ -1,0 +1,22 @@
+
+The SURVEYSELECT Procedure
+
+Selection Method     SRS
+Input Data Set       data
+Number of Obs Read   20
+Sample Size          20
+Sampling Weight      1.0000
+                                                  The MEANS Procedure
+
+ Variable        N
+ -----------------
+ POINTS         14
+ -----------------
+
+                                                  The MEANS Procedure
+
+ Variable        N
+ -----------------
+ POINTS          6
+ -----------------
+

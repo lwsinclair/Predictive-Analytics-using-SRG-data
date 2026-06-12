@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_surveyselect_split",
+  "source_file": "code.sas",
+  "source_blob_sha": "2831f1c880f1eb46953458d9b53f183dc04ca9de",
+  "source_commit": "b72060d4dd648c215cb0e18b88db6eac235f5118",
+  "tier": "real_data",
+  "notes": "PROC SURVEYSELECT 70/30 split + DATA step train/test separation; mock data substituted for proprietary Book2.xlsx"
+}

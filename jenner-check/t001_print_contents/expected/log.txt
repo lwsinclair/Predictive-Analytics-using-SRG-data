@@ -1,0 +1,19 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA data
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote data (20 rows, 23 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=data
+
+NOTE: PROC PRINT completed: 10 observations printed, 23 variables
+NOTE: PROC CONTENTS data=data
+
+NOTE: PROC CONTENTS completed: 20 observations, 23 variables

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-12T11:30:00Z",
+  "_captured_run_id": "r_019ebb9be7407d20a3ff153f2993a9b0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Read 20 rows from DATALINES.",
+    "PROC SURVEYSELECT completed.",
+    "Multi-output DATA step splits stream into: data_train data_test"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

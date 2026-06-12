@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_print_contents",
+  "source_file": "code.sas",
+  "source_blob_sha": "2831f1c880f1eb46953458d9b53f183dc04ca9de",
+  "source_commit": "b72060d4dd648c215cb0e18b88db6eac235f5118",
+  "tier": "real_data",
+  "notes": "PROC PRINT + PROC CONTENTS on SRG survey data; replaced PROC IMPORT of Book2.xlsx with inline DATALINES mock preserving column layout"
+}
